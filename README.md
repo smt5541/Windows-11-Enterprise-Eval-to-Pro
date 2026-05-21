@@ -2,6 +2,10 @@
 
 This tool is prepared to be deployed through Intune to allow a user to interactively convert an active trial of Windows 11 Enterprise Eval to Windows 11 Pro.
 
+## Requirements
+
+Before packaging, use the Windows Media Creation Tool to get the latest Windows 11 Pro ISO, and place it at `.\Files\Windows11Pro.iso`
+
 ## Branding Changes
 
 The CompanyName key in `Config/config.psd1` allows you to rebrand the dialogs.
